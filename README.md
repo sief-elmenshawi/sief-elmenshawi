@@ -63,5 +63,7 @@ Backend: multi-channel unified inbox with a WhatsApp adapter, real-time agent up
 
 ### 📊 GitHub Stats
 
-![Sief's GitHub stats](https://github-readme-stats.vercel.app/api?username=sief-elmenshawi&show_icons=true&hide_border=true&rank_icon=github)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sief-elmenshawi&layout=compact&hide_border=true)
+<p align="center">
+  <img height="200" alt="Sief's GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sief-elmenshawi&theme=github_dark" />
+  <img height="200" alt="Top languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sief-elmenshawi&theme=github_dark" />
+</p>
