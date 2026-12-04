@@ -25,10 +25,13 @@ Frontend: [ClinicFrontend](https://github.com/sief-elmenshawi/ClinicFrontend) �
 Backend: JWT auth with refresh tokens, Specification Pattern, Redis caching, rate limiting, and API versioning.
 Frontend: [E_Commerce.Web](https://github.com/sief-elmenshawi/E_Commerce.Web) — React + TypeScript.
 
-**[UnifiedInbox](https://github.com/sief-elmenshawi/UnifiedInbox)** (.NET · ASP.NET Core 8 · SignalR)
-Backend: multi-channel unified inbox with a WhatsApp adapter, real-time agent updates over SignalR, webhook ingestion with retries, media handling, and retention policies.
+**[Task Management](https://github.com/sief-elmenshawi/task-management-api)** (.NET 10 · Onion Architecture · React 19)
+Full-stack app: ASP.NET Core API with JWT + single-use rotating refresh tokens (reuse detection), Redis cache-aside, a background worker with startup recovery, rate limiting, SQL Server, and a React + TypeScript frontend. Runs with one `docker compose up`, with unit tests, Testcontainers integration tests, a Postman/Newman suite, and demo videos.
 
-**Other projects:** [Gym Management System](https://github.com/sief-elmenshawi/GymManagementSystem) (ASP.NET Core MVC, N-Tier)
+**[UnifiedInbox](https://github.com/sief-elmenshawi/UnifiedInbox)** (.NET · ASP.NET Core 8 · SignalR)
+Backend: multi-channel unified inbox with a WhatsApp adapter, real-time agent updates over SignalR, signed webhook ingestion with retries, media handling, and retention policies. Recently hardened: enforced password-change flow, token revocation on role/password change, refresh-rotation race fix, and duplicate-send protection.
+
+**Other projects:** [Gym Management System](https://github.com/sief-elmenshawi/GymManagementSystem) (ASP.NET Core MVC, N-Tier; updated Nov 2026 with transactional booking creation + unique index, role-matrix tests, SQL-backed paging, and 137 passing tests)
 
 ---
 
@@ -50,9 +53,10 @@ Backend: multi-channel unified inbox with a WhatsApp adapter, real-time agent up
 **Frontend:** React, TypeScript, Ant Design, Tailwind
 **Auth & Security:** JWT + Refresh Tokens, Role-Based Authorization, ASP.NET Core Identity / Spring Security
 **Database & Caching:** SQL Server, PostgreSQL, Redis
+**DevOps:** Docker, Docker Compose, GitHub Actions CI
 **Messaging & Real-time:** RabbitMQ, SignalR
 **Quality & Resilience:** FluentValidation, Global Exception Handling, Rate Limiting, Health Checks, API Versioning
-**Testing:** xUnit, Moq, FluentAssertions, JUnit, Mockito
+**Testing:** xUnit, NSubstitute, Moq, FluentAssertions, Testcontainers, Vitest, JUnit, Mockito, Postman/Newman
 **Logging & Observability:** Serilog, OpenTelemetry/Jaeger
 
 ---
